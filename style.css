@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff7aa2, #ffc1d9);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Start screen */
+#startScreen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff7aa2, #ffc1d9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+  z-index: 10;
+}
+
+/* Floating hearts */
+.hearts span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 18px;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Page wrapper */
+.page.hidden {
+  display: none;
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card look */
+.section > * {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 20px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+}
+
+/* Photo */
+.photo-box {
+  aspect-ratio: 3 / 4;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: opacity 1.5s ease;
+}
+
+/* Text */
+.line {
+  opacity: 0;
+  transform: translateY(15px);
+  margin: 10px 0;
+  color: white;
+  font-size: 16px;
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.line.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.final {
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.scroll-hint {
+  margin-top: 15px;
+  color: white;
+  background: none;
+  box-shadow: none;
+}
+
+/* Promises */
+.promises-section h1 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.promises {
+  text-align: left;
+  color: white;
+  margin: 10px 0;
+}
+
+.promises li {
+  margin-bottom: 10px;
+}
+
+/* Request box */
+.request-box p {
+  color: white;
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  height: 90px;
+  border-radius: 12px;
+  border: none;
+  padding: 10px;
+  resize: none;
+}
+
+.ending {
+  margin-top: 15px;
+  color: white;
+}
+/* Password screen */
+#passwordScreen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #ff7aa2, #ffc1d9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  z-index: 20;
+}
+
+#passwordScreen input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px 0;
+  width: 200px;
+  text-align: center;
+}
+
+#passwordScreen button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: #ff4d6d;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Cute submit button */
+.cute-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cute-btn:hover {
+  background: #ff1e4d;
+}
